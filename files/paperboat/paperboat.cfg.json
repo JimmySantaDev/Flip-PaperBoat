@@ -1,0 +1,17 @@
+{
+    "CVars": {
+        "gOpenWindows": {
+            "Menu": 0
+        },
+        "gSettings": {
+            "ControlNav": 1,
+            "InterpolationFPS": 30,
+            "LowResMode": 0,
+            "MatchRefreshRate": 0,
+            "MSAAValue": 1,
+            "OpenMenuBar": 0,
+            "TextureFilter": 1,
+            "VsyncEnabled": 1
+        }
+    }
+}
